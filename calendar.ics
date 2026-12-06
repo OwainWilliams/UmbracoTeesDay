@@ -167,10 +167,10 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:umbracotees-2026-12-11@isitumbracoteesday.today
-DTSTAMP:20261126T150750Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+UID:umbracotees-2026-12-18@isitumbracoteesday.today
+DTSTAMP:20261206T120253Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:#UmbracoTees Day 👕
 DESCRIPTION:Wear your Umbraco merch and share a photo with #umbracoTees.\nh
  ttps://isitumbracoteesday.today
